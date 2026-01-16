@@ -1,4 +1,5 @@
 import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import AICard from '@/components/AICard';
 import { aiData } from '@/lib/data';
 
